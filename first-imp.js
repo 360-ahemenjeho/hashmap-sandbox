@@ -1,4 +1,4 @@
-import { murmur3_32 } from "./utils.js";
+import { murmur3_32 } from "./lib.js";
 
 class HashMap {
   len = 6;
